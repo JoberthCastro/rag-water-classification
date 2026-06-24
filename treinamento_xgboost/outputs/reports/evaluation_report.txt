@@ -1,0 +1,24 @@
+Modo de features: raw
+Accuracy: 0.9237
+F1 Macro: 0.8629
+AUC-ROC macro (OvR): 0.9897
+Precision por classe: {'Ruim': 0.6958877696885077, 'Marginal': 0.8758875869967404, 'Regular': 0.8733037733603143, 'Boa': 0.986119280651849}
+Recall por classe: {'Ruim': 0.824328581554698, 'Marginal': 0.7560953351483718, 'Regular': 0.9232668984285287, 'Boa': 0.989305511216879}
+F1 por classe: {'Ruim': 0.7546822893195133, 'Marginal': 0.8115949127361186, 'Regular': 0.8975905917616743, 'Boa': 0.987709826343951}
+
+              precision    recall  f1-score   support
+
+        Ruim       0.70      0.82      0.75     25394
+    Marginal       0.88      0.76      0.81     65747
+     Regular       0.87      0.92      0.90     63571
+         Boa       0.99      0.99      0.99    206742
+
+    accuracy                           0.92    361454
+   macro avg       0.86      0.87      0.86    361454
+weighted avg       0.93      0.92      0.92    361454
+
+
+Metas:
+  Acurácia >= 0.88: OK
+  AUC-ROC macro >= 0.90: OK
+  Recall classe Ruim >= 0.85: NAO ATINGIDO

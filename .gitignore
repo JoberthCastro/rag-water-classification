@@ -1,0 +1,37 @@
+# ============================================================
+# Credenciais — nunca versionar
+# ============================================================
+seu_cracha.json
+.env
+.env.*
+
+# ============================================================
+# Datasets grandes (limite GitHub: 100 MB por arquivo)
+# Baixar: treinamento_xgboost/data/DATASET.md
+# ============================================================
+**/Combined_dataset.csv
+
+# ============================================================
+# Modelos treinados (regenerar via notebook)
+# ============================================================
+**/xgb_water_quality.json
+**/xgb_water_quality.joblib
+*.joblib
+
+# ============================================================
+# Artefatos gerados localmente (regeneráveis)
+# ============================================================
+**/db_chroma/
+optuna_study.db
+*.db
+
+# ============================================================
+# Python / Jupyter / SO
+# ============================================================
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+Thumbs.db
